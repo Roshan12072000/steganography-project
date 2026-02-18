@@ -170,10 +170,10 @@ INFO: Decoding Done Successfully
 ## 🎯 Applications
 
 * Secure data transmission
-* Digital watermarking
-* Copyright protection
+* Online Election
+* Military application
 * Confidential communication
-* Cybersecurity learning
+
 
 ---
 
